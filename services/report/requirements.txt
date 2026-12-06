@@ -1,0 +1,5 @@
+# TEST FIXTURE: outdated packages with known CVEs for SCA testing. DO NOT MERGE.
+django==2.0
+pillow==6.0.0
+pyyaml==5.1
+werkzeug==0.15.0
